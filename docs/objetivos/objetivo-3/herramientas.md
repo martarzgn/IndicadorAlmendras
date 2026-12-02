@@ -3,6 +3,7 @@
 Los criterios están en el issue 
 [#14](https://github.com/martarzgn/IndicadorAlmendras/issues/14). Cada medida se hace con hyperfine, repitiendo 10 veces. Cada herramienta se instala con `uv tool install --no-cache`, para empezar siempre de cero.
 
+
 ## Elección del gestor de dependencias
 
 - poetry: 9,459 s ± 0,159 s de instalación. [instalacion-poetry](../../../img/instalacion-poetry.png)
@@ -12,3 +13,8 @@ Los criterios están en el issue
 - hatch: 13,307 s ± 1,249 s de instalación. [instalacion-hatch](../../../img/instalacion-hatch.png)
 
 - uv: 8,730 s ± 1,475 s de instalación. [instalacion-uv](../../../img/instalacion-uv.png)
+
+
+## Elección del gestor de tareas
+
+- poethepoet: 728,2 ms ± 123,4 ms de instalación. [instalacion-poethepoet](../../../img/instalacion-poethepoet.png)
