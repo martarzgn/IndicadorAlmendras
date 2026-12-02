@@ -1,0 +1,9 @@
+# Elección del gestor de dependencias y de tareas
+
+Los criterios están en el issue 
+[#14](https://github.com/martarzgn/IndicadorAlmendras/issues/14). Cada medida se hace con hyperfine, repitiendo 10 veces. Cada herramienta se instala con `uv tool install --no-cache`, para empezar siempre de cero.
+
+## Elección del gestor de dependencias
+
+- poetry: 9,459 s ± 0,159 s de instalación. [instalacion-poetry](../../../img/instalacion-poetry.png)
+
