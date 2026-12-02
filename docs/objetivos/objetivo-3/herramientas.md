@@ -17,4 +17,4 @@ Los criterios están en el issue
 
 ## Elección del gestor de tareas
 
-- poethepoet: 728,2 ms ± 123,4 ms de instalación. [instalacion-poethepoet](../../../img/instalacion-poethepoet.png)
+- poethepoet: 0,728 s ± 0,123 s de instalación. [instalacion-poethepoet](../../../img/instalacion-poethepoet.png)
