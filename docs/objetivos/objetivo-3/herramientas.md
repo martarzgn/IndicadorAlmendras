@@ -20,3 +20,5 @@ Los criterios están en el issue
 - poethepoet: 0,728 s ± 0,123 s de instalación. [instalacion-poethepoet](../../../img/instalacion-poethepoet.png)
 
 - doit: 0,407 s ± 0,064 s de instalación. [instalacion-doit](../../../img/instalacion-doit.png)
+
+- nox: 1,217 s ± 0,180 s de instalación. [instalacion-nox](../../../img/instalacion-nox.png)
