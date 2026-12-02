@@ -7,3 +7,4 @@ Los criterios están en el issue
 
 - poetry: 9,459 s ± 0,159 s de instalación. [instalacion-poetry](../../../img/instalacion-poetry.png)
 
+- pdm: 5.409 s ± 0.936 s de instalación. [instalacion-pdm](../../../img/instalacion-pdm.png)
