@@ -10,3 +10,5 @@ Los criterios están en el issue
 - pdm: 5,409 s ± 0,936 s de instalación. [instalacion-pdm](../../../img/instalacion-pdm.png)
 
 - hatch: 13,307 s ± 1,249 s de instalación. [instalacion-hatch](../../../img/instalacion-hatch.png)
+
+- uv: 8,730 s ± 1,475 s de instalación. [instalacion-uv](../../../img/instalacion-uv.png)
