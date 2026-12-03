@@ -22,3 +22,5 @@ Los criterios están en el issue
 - doit: 0,407 s ± 0,064 s de instalación. [instalacion-doit](../../../img/instalacion-doit.png)
 
 - nox: 1,217 s ± 0,180 s de instalación. [instalacion-nox](../../../img/instalacion-nox.png)
+
+- make: 0,550 s ± 0,022 s de instalación. [instalacion-make](../../../img/instalacion-make.png)
