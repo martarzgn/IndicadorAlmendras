@@ -6,6 +6,8 @@ Los criterios están en el issue
 
 ## Elección del gestor de dependencias
 
+pipenv, conda y pixi no usan pyproject.toml, el fichero estándar de Python, sino su propio formato, así que no las mido.
+
 - poetry: 19,891 s ± 4,405 s de instalación. [instalacion-poetry](../../../img/instalacion-poetry.png)
 
 - pdm: 12,055 s ± 0,459 s de instalación. [instalacion-pdm](../../../img/instalacion-pdm.png)
