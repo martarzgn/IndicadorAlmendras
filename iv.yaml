@@ -1,2 +1,5 @@
 lenguaje: python
 entidad: indicador_almendras/cooperativa.py
+automatizar:
+  fichero: Makefile
+  orden: make
