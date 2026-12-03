@@ -33,3 +33,5 @@ Los criterios están en el issue
 - make: 0,097 s ± 0,027 s de ejecución. [ejecucion-check-make](../../../img/ejecucion-check-make.png)
 
 - poethepoet: 0,177 s ± 0,025 s de ejecución. [ejecucion-check-poethepoet](../../../img/ejecucion-check-poethepoet.png)
+
+- doit: 0,203 s ± 0,021 s de ejecución. [ejecucion-check-doit](../../../img/ejecucion-check-doit.png)
