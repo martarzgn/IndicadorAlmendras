@@ -35,3 +35,5 @@ Los criterios están en el issue
 - poethepoet: 0,177 s ± 0,025 s de ejecución. [ejecucion-check-poethepoet](../../../img/ejecucion-check-poethepoet.png)
 
 - doit: 0,203 s ± 0,021 s de ejecución. [ejecucion-check-doit](../../../img/ejecucion-check-doit.png)
+
+- nox: 0,191 s ± 0,034 s de ejecución. [ejecucion-check-nox](../../../img/ejecucion-check-nox.png)
