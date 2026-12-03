@@ -16,6 +16,9 @@ pipenv, conda y pixi no usan pyproject.toml, el fichero estándar de Python, sin
 
 - uv: 8,730 s ± 1,475 s de instalación. [instalacion-uv](../../../img/instalacion-uv.png)
 
+### Elección
+
+Las cuatro usan pyproject.toml, así que decide el tiempo de instalación. Elijo hatch porque es la que menos tarda en instalarse, 6,608 s, frente a 8,730 s de uv, 12,055 s de pdm y 19,891 s de poetry.
 
 ## Elección del gestor de tareas
 
@@ -39,3 +42,8 @@ pipenv, conda y pixi no usan pyproject.toml, el fichero estándar de Python, sin
 - doit: 0,203 s ± 0,021 s de ejecución. [ejecucion-check-doit](../../../img/ejecucion-check-doit.png)
 
 - nox: 0,191 s ± 0,034 s de ejecución. [ejecucion-check-nox](../../../img/ejecucion-check-nox.png)
+
+
+### Elección
+
+doit es la que menos tarda en instalarse, pero make ejecuta check en 0,097 s frente a 0,203 s de doit. Como las tareas se lanzan muchas más veces de las que se instala la herramienta, con 2 ejecuciones de make ya ha recuperado los 0,143 s que tarda de más en instalarse. Elijo make.
