@@ -32,4 +32,4 @@ Los criterios están en el issue
 
 - make: 0,097 s ± 0,027 s de ejecución. [ejecucion-check-make](../../../img/ejecucion-check-make.png)
 
-- poethepoet: guarda las tareas dentro de pyproject.toml. 0,177 s  ± 0,025 s de ejecución. [ejecucion-check-poethepoet](../../../img/ejecucion-check-poethepoet.png)
+- poethepoet: 0,177 s ± 0,025 s de ejecución. [ejecucion-check-poethepoet](../../../img/ejecucion-check-poethepoet.png)
