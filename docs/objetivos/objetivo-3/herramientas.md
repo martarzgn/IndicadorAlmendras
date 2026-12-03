@@ -17,6 +17,8 @@ Los criterios están en el issue
 
 ## Elección del gestor de tareas
 
+### Tiempo de instalación
+
 - poethepoet: 0,728 s ± 0,123 s de instalación. [instalacion-poethepoet](../../../img/instalacion-poethepoet.png)
 
 - doit: 0,407 s ± 0,064 s de instalación. [instalacion-doit](../../../img/instalacion-doit.png)
@@ -24,3 +26,8 @@ Los criterios están en el issue
 - nox: 1,217 s ± 0,180 s de instalación. [instalacion-nox](../../../img/instalacion-nox.png)
 
 - make: 0,550 s ± 0,022 s de instalación. [instalacion-make](../../../img/instalacion-make.png)
+
+
+### Tiempo de ejecución de check
+
+- make: 0,084 s ± 0,030 s de ejecución. [ejecucion-check-make](../../../img/ejecucion-check-make.png)
