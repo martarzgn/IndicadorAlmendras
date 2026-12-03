@@ -104,9 +104,11 @@ con tu cosecha, que es lo que mis padres no tienen.
 - [Milestones](docs/objetivos/objetivo-1/milestones.md)
 
 ## Automatización (Objetivo 3)
-PAra usar el proyecto haace falta tener instalado Python 3.12 o posterior, hatch y make.
-Para instalar el proyecto y sus dependencias se logra con `make install`.
-Para comprobar que el código no tiene errores de sintaxis utilizamos `make check`.
+Para usar el proyecto hace falta tener instalados Python 3.12 o posterior, hatch y make.
+
+Para instalar el proyecto y sus dependencias se usa `make install`.
+
+Para comprobar que el código no tiene errores de sintaxis: `make check`.
 
 [Enlace a la elección de las herramientas](docs/objetivos/objetivo-3/herramientas.md)
 
