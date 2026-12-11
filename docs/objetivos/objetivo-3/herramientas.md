@@ -1,7 +1,7 @@
 # Elección del gestor de dependencias y de tareas
 
 Los criterios están en el issue 
-[#14](https://github.com/martarzgn/IndicadorAlmendras/issues/14). Cada medida se hace con hyperfine, repitiendo 10 veces.
+[#14](https://github.com/martarzgn/IndicadorAlmendras/issues/14). Cada medida se hace con hyperfine, repitiendo 10 veces. Todo se mide en mi ordenador con Ubuntu 24.04.4 LTS.
 
 
 ## Elección del gestor de dependencias
