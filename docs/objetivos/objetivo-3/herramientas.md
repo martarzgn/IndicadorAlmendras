@@ -34,6 +34,7 @@ Las cinco usan pyproject.toml, así que decide el tiempo de instalación. Elijo 
 
 - make: 0,550 s ± 0,022 s de instalación. [instalacion-make](../../../img/instalacion-make.png)
 
+- hatch: no suma tiempo de instalación porque ya está instalado como gestor de dependencias.
 
 ### Tiempo de ejecución de check
 
@@ -45,7 +46,9 @@ Las cinco usan pyproject.toml, así que decide el tiempo de instalación. Elijo 
 
 - nox: 0,191 s ± 0,034 s de ejecución. [ejecucion-check-nox](../../../img/ejecucion-check-nox.png)
 
+- hatch: 0,155 s ± 0,002 s de ejecución. [ejecucion-check-hatch](../../../img/ejecucion-check-hatch.png)
+
 
 ### Elección
 
-doit es la que menos tarda en instalarse, pero make ejecuta check en 0,097 s frente a 0,203 s de doit. Como las tareas se lanzan muchas más veces de las que se instala la herramienta, con 2 ejecuciones de make ya ha recuperado los 0,143 s que tarda de más en instalarse. Elijo make.
+doit es la que menos tarda en instalarse, pero make ejecuta check en 0,097 s frente a 0,203 s de doit. Como las tareas se lanzan muchas más veces de las que se instala la herramienta, con 2 ejecuciones de make ya ha recuperado los 0,143 s que tarda de más en instalarse.  Elijo make.
