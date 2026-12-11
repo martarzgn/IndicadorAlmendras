@@ -6,7 +6,7 @@ Los criterios están en el issue
 
 ## Elección del gestor de dependencias
 
-pipenv, conda y pixi no usan pyproject.toml, el fichero estándar de Python, sino su propio formato, así que no las mido.
+pipenv y conda no usan pyproject.toml, el fichero estándar de Python, sino su propio formato, así que no las mido.
 
 - poetry: 19,891 s ± 4,405 s de instalación. [instalacion-poetry](../../../img/instalacion-poetry.png)
 
@@ -15,6 +15,8 @@ pipenv, conda y pixi no usan pyproject.toml, el fichero estándar de Python, sin
 - hatch: 6,608 s ± 1,540 s de instalación. [instalacion-hatch](../../../img/instalacion-hatch.png)
 
 - uv: 8,730 s ± 1,475 s de instalación. [instalacion-uv](../../../img/instalacion-uv.png)
+
+- pixi: 7,777 s ± 4,074 s de instalación. [instalacion-pixi](../../../img/instalacion-pixi.png)
 
 ### Elección
 
