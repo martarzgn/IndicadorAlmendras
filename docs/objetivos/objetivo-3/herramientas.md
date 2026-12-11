@@ -20,7 +20,7 @@ pipenv y conda no usan pyproject.toml, el fichero estándar de Python, sino su p
 
 ### Elección
 
-Las cuatro usan pyproject.toml, así que decide el tiempo de instalación. Elijo hatch porque es la que menos tarda en instalarse, 6,608 s, frente a 8,730 s de uv, 12,055 s de pdm y 19,891 s de poetry.
+Las cinco usan pyproject.toml, así que decide el tiempo de instalación. Elijo hatch porque es la que menos tarda en instalarse, 6,608 s, frente a 7,777 s de pixi, 8,730 s de uv,  12,055 s de pdm y 19,891 s de poetry.
 
 ## Elección del gestor de tareas
 
