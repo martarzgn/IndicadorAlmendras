@@ -1,10 +1,19 @@
 # Elección del gestor de dependencias y de tareas
 
-Los criterios están en el issue 
-[#14](https://github.com/martarzgn/IndicadorAlmendras/issues/14): tiempo de instalación, tiempo de ejecución de check en el gestor de tareas y que use pyproject.toml en el gestor de dependencias. Cada medida se hace con hyperfine, repitiendo 10 veces. Todo se mide en mi ordenador con Ubuntu 24.04.4 LTS.
+Si alguien se baja el repositorio tiene que instalarlo todo a mano y cada uno puede descargarse unas dependencias distintas por lo que es necesario encontrar una forma general de instalar las dependencias y ejecutar las tareas [#14](https://github.com/martarzgn/IndicadorAlmendras/issues/14).
 
+Cada medida se hace con hyperfine, repitiendo 10 veces. Todo se mide en mi ordenador con Ubuntu 24.04.4 LTS.
 
 ## Elección del gestor de dependencias
+
+### Criterios
+
+- Tiempo de instalación: Lo que tarda en instalarse la herramienta.
+- Que use pyproject.toml: El fichero estándar de Python para describir el proyecto y sus dependencias, como describen en el [PEP 621](https://peps.python.org/pep-0621/).
+
+### Tiempo de instalación
+
+Tomo como tiempo de instalación lo que tarda en instalarse desde cero, por eso mido sin caché. Es importante elegir bien porque se va a instalar y probar muchas veces y es decisivo que tarde poco.
 
 pipenv y conda no usan pyproject.toml, el fichero estándar de Python, sino su propio formato, así que no las mido.
 
@@ -23,6 +32,11 @@ pipenv y conda no usan pyproject.toml, el fichero estándar de Python, sino su p
 Las cinco usan pyproject.toml, así que decide el tiempo de instalación. Elijo hatch porque es la que menos tarda en instalarse, 6,608 s, frente a 7,777 s de pixi, 8,730 s de uv,  12,055 s de pdm y 19,891 s de poetry.
 
 ## Elección del gestor de tareas
+
+### Criterios
+
+- Tiempo de instalación: Lo que tarda en instalarse la heraamienta.
+- Tiempo de ejecución de check: lo que tarda en ejecutar la tarea check. Es importante porque se lanza muchas más veces de las que se instala la herramienta.
 
 ### Tiempo de instalación
 
