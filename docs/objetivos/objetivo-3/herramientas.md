@@ -40,7 +40,7 @@ Las cinco usan pyproject.toml, así que decide el tiempo de instalación. Elijo 
 
 - [poethepoet](https://poethepoet.natn.io/): 0,526 s ± 0,032 s de instalación con uv, más 1,108 s de instalar uv, 1,634 s en total.  [instalacion-poethepoet](../../../img/instalacion-poethepoet.png)
 
-- [doit](https://pydoit.org/): 0,407 s ± 0,064 s de instalación. [instalacion-doit](../../../img/instalacion-doit.png)
+- [doit](https://pydoit.org/): 0,443 s ± 0,059 s de instalación con uv, más 1,108 s de instalar uv, 1,551 s en total. [instalacion-doit](../../../img/instalacion-doit.png)
 
 - [nox](https://nox.thea.codes/en/stable/): 1,217 s ± 0,180 s de instalación. [instalacion-nox](../../../img/instalacion-nox.png)
 
