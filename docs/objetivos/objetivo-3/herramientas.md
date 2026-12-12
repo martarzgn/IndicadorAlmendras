@@ -15,15 +15,15 @@ Cada medida se hace con hyperfine, repitiendo porque el tiempo cambia de una vez
 
 Tomo como tiempo de instalación lo que tarda en instalarse desde cero, por eso mido sin caché. Es importante elegir bien porque se va a instalar y probar muchas veces y es decisivo que tarde poco.
 
-- poetry: 19,891 s ± 4,405 s de instalación. [instalacion-poetry](../../../img/instalacion-poetry.png)
+- [poetry](https://python-poetry.org/): 19,891 s ± 4,405 s de instalación. [instalacion-poetry](../../../img/instalacion-poetry.png)
 
-- pdm: 12,055 s ± 0,459 s de instalación. [instalacion-pdm](../../../img/instalacion-pdm.png)
+- [pdm](https://pdm-project.org/en/latest/): 12,055 s ± 0,459 s de instalación. [instalacion-pdm](../../../img/instalacion-pdm.png)
 
-- hatch: 6,608 s ± 1,540 s de instalación. [instalacion-hatch](../../../img/instalacion-hatch.png)
+- [hatch](https://hatch.pypa.io/latest/): 6,608 s ± 1,540 s de instalación. [instalacion-hatch](../../../img/instalacion-hatch.png)
 
-- uv: 8,730 s ± 1,475 s de instalación. [instalacion-uv](../../../img/instalacion-uv.png)
+- [uv](https://docs.astral.sh/uv/): 8,730 s ± 1,475 s de instalación. [instalacion-uv](../../../img/instalacion-uv.png)
 
-- pixi: 7,777 s ± 4,074 s de instalación. [instalacion-pixi](../../../img/instalacion-pixi.png)
+- [pixi](https://pixi.prefix.dev/latest/): 7,777 s ± 4,074 s de instalación. [instalacion-pixi](../../../img/instalacion-pixi.png)
 
 ### Elección
 
