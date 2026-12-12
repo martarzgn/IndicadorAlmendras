@@ -27,7 +27,7 @@ Tomo como tiempo de instalación lo que tarda en instalarse desde cero, por eso 
 
 ### Elección
 
-Las cinco usan pyproject.toml, así que decide el tiempo de instalación. Elijo hatch porque es la que menos tarda en instalarse, 6,608 s, frente a 7,777 s de pixi, 8,730 s de uv,  12,055 s de pdm y 19,891 s de poetry.
+Las cinco usan pyproject.toml, así que decide el tiempo de instalación. Elijo uv porque es la que menos tarda en instalarse, 1,108 s, frente a 1,718 s de pixi, 2,128 s de pdm, 3,090 s de poetry y 3,196 s de hatch.
 
 ## Elección del gestor de tareas
 
