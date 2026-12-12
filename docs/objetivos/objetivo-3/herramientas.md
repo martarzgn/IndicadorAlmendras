@@ -63,5 +63,4 @@ Las cinco usan pyproject.toml, así que decide el tiempo de instalación. Elijo 
 
 ### Elección
 
-doit es la que menos tarda en instalarse, pero make ejecuta check en 0,097 s frente a 0,203 s de doit. Como las tareas se lanzan muchas más veces de las que se instala la herramienta, con 2 ejecuciones de make ya ha recuperado los 0,143 s que tarda de más en instalarse. 
-hatch no añade tiempo de instalación porque ya se usa para las dependencias. Mientras que make ejecuta check en 0,097 s, hatch lo hace en 0,155 s; make tarda 0,058 s menos en cada check, así que recuperaría sus 0,550 s de instalación en unas 10 ejecuciones. Elijo make.
+Elijo make porque es la que menos tarda en instalarse, 0,391 s, frente a 1,551 s de doit, 1,634 s de poethepoet, 1,915 s de nox y 3,196 s de hatch. También es la que menos tarda en ejecutar check, 0,097 s, frente a 0,155 s de hatch, 0,177 s de poethepoet, 0,191 s de nox y 0,203 s de doit.
