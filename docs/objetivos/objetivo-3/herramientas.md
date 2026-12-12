@@ -17,7 +17,7 @@ Tomo como tiempo de instalación lo que tarda en instalarse desde cero, por eso 
 
 - [poetry](https://python-poetry.org/): 19,891 s ± 4,405 s de instalación. [instalacion-poetry](../../../img/instalacion-poetry.png)
 
-- [pdm](https://pdm-project.org/en/latest/): 12,055 s ± 0,459 s de instalación. [instalacion-pdm](../../../img/instalacion-pdm.png)
+- [pdm](https://pdm-project.org/en/latest/): 1,020 s ± 0,161 s de instalación con uv, más 1,108 s de instalar uv, 2,128 s en total.  [instalacion-pdm](../../../img/instalacion-pdm.png)
 
 - [hatch](https://hatch.pypa.io/latest/): 6,608 s ± 1,540 s de instalación. [instalacion-hatch](../../../img/instalacion-hatch.png)
 
