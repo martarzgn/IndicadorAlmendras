@@ -42,7 +42,7 @@ Las cinco usan pyproject.toml, así que decide el tiempo de instalación. Elijo 
 
 - [doit](https://pydoit.org/): 0,443 s ± 0,059 s de instalación con uv, más 1,108 s de instalar uv, 1,551 s en total. [instalacion-doit](../../../img/instalacion-doit.png)
 
-- [nox](https://nox.thea.codes/en/stable/): 1,217 s ± 0,180 s de instalación. [instalacion-nox](../../../img/instalacion-nox.png)
+- [nox](https://nox.thea.codes/en/stable/): 0,807 s ± 0,143 s de instalación con uv, más 1,108 s de instalar uv, 1,915 s en total. [instalacion-nox](../../../img/instalacion-nox.png)
 
 - [make](https://www.gnu.org/software/make/): 0,550 s ± 0,022 s de instalación. [instalacion-make](../../../img/instalacion-make.png)
 
