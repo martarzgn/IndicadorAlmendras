@@ -1,0 +1,55 @@
+# Elección del gestor de dependencias y de tareas
+
+Los criterios están en el issue 
+[#14](https://github.com/martarzgn/IndicadorAlmendras/issues/14): tiempo de instalación, tiempo de ejecución de check en el gestor de tareas y que use pyproject.toml en el gestor de dependencias. Cada medida se hace con hyperfine, repitiendo 10 veces. Todo se mide en mi ordenador con Ubuntu 24.04.4 LTS.
+
+
+## Elección del gestor de dependencias
+
+pipenv y conda no usan pyproject.toml, el fichero estándar de Python, sino su propio formato, así que no las mido.
+
+- poetry: 19,891 s ± 4,405 s de instalación. [instalacion-poetry](../../../img/instalacion-poetry.png)
+
+- pdm: 12,055 s ± 0,459 s de instalación. [instalacion-pdm](../../../img/instalacion-pdm.png)
+
+- hatch: 6,608 s ± 1,540 s de instalación. [instalacion-hatch](../../../img/instalacion-hatch.png)
+
+- uv: 8,730 s ± 1,475 s de instalación. [instalacion-uv](../../../img/instalacion-uv.png)
+
+- pixi: 7,777 s ± 4,074 s de instalación. [instalacion-pixi](../../../img/instalacion-pixi.png)
+
+### Elección
+
+Las cinco usan pyproject.toml, así que decide el tiempo de instalación. Elijo hatch porque es la que menos tarda en instalarse, 6,608 s, frente a 7,777 s de pixi, 8,730 s de uv,  12,055 s de pdm y 19,891 s de poetry.
+
+## Elección del gestor de tareas
+
+### Tiempo de instalación
+
+- poethepoet: 0,728 s ± 0,123 s de instalación. [instalacion-poethepoet](../../../img/instalacion-poethepoet.png)
+
+- doit: 0,407 s ± 0,064 s de instalación. [instalacion-doit](../../../img/instalacion-doit.png)
+
+- nox: 1,217 s ± 0,180 s de instalación. [instalacion-nox](../../../img/instalacion-nox.png)
+
+- make: 0,550 s ± 0,022 s de instalación. [instalacion-make](../../../img/instalacion-make.png)
+
+- hatch: no suma tiempo de instalación porque ya está instalado como gestor de dependencias.
+
+### Tiempo de ejecución de check
+
+- make: 0,097 s ± 0,027 s de ejecución. [ejecucion-check-make](../../../img/ejecucion-check-make.png)
+
+- poethepoet: 0,177 s ± 0,025 s de ejecución. [ejecucion-check-poethepoet](../../../img/ejecucion-check-poethepoet.png)
+
+- doit: 0,203 s ± 0,021 s de ejecución. [ejecucion-check-doit](../../../img/ejecucion-check-doit.png)
+
+- nox: 0,191 s ± 0,034 s de ejecución. [ejecucion-check-nox](../../../img/ejecucion-check-nox.png)
+
+- hatch: 0,155 s ± 0,002 s de ejecución. [ejecucion-check-hatch](../../../img/ejecucion-check-hatch.png)
+
+
+### Elección
+
+doit es la que menos tarda en instalarse, pero make ejecuta check en 0,097 s frente a 0,203 s de doit. Como las tareas se lanzan muchas más veces de las que se instala la herramienta, con 2 ejecuciones de make ya ha recuperado los 0,143 s que tarda de más en instalarse. 
+hatch no añade tiempo de instalación porque ya se usa para las dependencias. Mientras que make ejecuta check en 0,097 s, hatch lo hace en 0,155 s; make tarda 0,058 s menos en cada check, así que recuperaría sus 0,550 s de instalación en unas 10 ejecuciones. Elijo make.
