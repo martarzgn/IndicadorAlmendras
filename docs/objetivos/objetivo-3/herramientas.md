@@ -38,15 +38,15 @@ Las cinco usan pyproject.toml, así que decide el tiempo de instalación. Elijo 
 
 ### Tiempo de instalación
 
-- poethepoet: 0,728 s ± 0,123 s de instalación. [instalacion-poethepoet](../../../img/instalacion-poethepoet.png)
+- [poethepoet](https://poethepoet.natn.io/): 0,728 s ± 0,123 s de instalación. [instalacion-poethepoet](../../../img/instalacion-poethepoet.png)
 
-- doit: 0,407 s ± 0,064 s de instalación. [instalacion-doit](../../../img/instalacion-doit.png)
+- [doit](https://pydoit.org/): 0,407 s ± 0,064 s de instalación. [instalacion-doit](../../../img/instalacion-doit.png)
 
-- nox: 1,217 s ± 0,180 s de instalación. [instalacion-nox](../../../img/instalacion-nox.png)
+- [nox](https://nox.thea.codes/en/stable/): 1,217 s ± 0,180 s de instalación. [instalacion-nox](../../../img/instalacion-nox.png)
 
-- make: 0,550 s ± 0,022 s de instalación. [instalacion-make](../../../img/instalacion-make.png)
+- [make](https://www.gnu.org/software/make/): 0,550 s ± 0,022 s de instalación. [instalacion-make](../../../img/instalacion-make.png)
 
-- hatch: no suma tiempo de instalación porque ya está instalado como gestor de dependencias.
+- [hatch](https://hatch.pypa.io/latest/): no suma tiempo de instalación porque ya está instalado como gestor de dependencias.
 
 ### Tiempo de ejecución de check
 
