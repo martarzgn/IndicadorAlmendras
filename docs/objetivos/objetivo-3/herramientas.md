@@ -19,7 +19,7 @@ Tomo como tiempo de instalación lo que tarda en instalarse desde cero, por eso 
 
 - [pdm](https://pdm-project.org/en/latest/): 1,020 s ± 0,161 s de instalación con uv, más 1,108 s de instalar uv, 2,128 s en total.  [instalacion-pdm](../../../img/instalacion-pdm.png)
 
-- [hatch](https://hatch.pypa.io/latest/): 6,608 s ± 1,540 s de instalación. [instalacion-hatch](../../../img/instalacion-hatch.png)
+- [hatch](https://hatch.pypa.io/latest/): 2,088 s ± 0,169 s de instalación con uv, más 1,108 s de instalar uv, 3,196 s en total. [instalacion-hatch](../../../img/instalacion-hatch.png)
 
 - [uv](https://docs.astral.sh/uv/): 1,108 s ± 0,168 s de instalación. [instalacion-uv](../../../img/instalacion-uv.png)
 
