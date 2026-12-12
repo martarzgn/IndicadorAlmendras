@@ -2,7 +2,7 @@
 
 Si alguien se baja el repositorio tiene que instalarlo todo a mano y cada uno puede descargarse unas dependencias distintas por lo que es necesario encontrar una forma general de instalar las dependencias y ejecutar las tareas [#14](https://github.com/martarzgn/IndicadorAlmendras/issues/14).
 
-Cada medida se hace con hyperfine, repitiendo 10 veces. Todo se mide en mi ordenador con Ubuntu 24.04.4 LTS.
+Cada medida se hace con hyperfine, repitiendo porque el tiempo cambia de una vez a otra y hago 10 porque es el mínimo que hace hyperfine por defecto y no más para que no tarde demasiado. Todo se mide en mi ordenador con Ubuntu 24.04.4 LTS.
 
 ## Elección del gestor de dependencias
 
