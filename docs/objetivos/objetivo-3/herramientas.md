@@ -44,7 +44,7 @@ Las cinco usan pyproject.toml, así que decide el tiempo de instalación. Elijo 
 
 - [nox](https://nox.thea.codes/en/stable/): 0,807 s ± 0,143 s de instalación con uv, más 1,108 s de instalar uv, 1,915 s en total. [instalacion-nox](../../../img/instalacion-nox.png)
 
-- [make](https://www.gnu.org/software/make/): 0,550 s ± 0,022 s de instalación. [instalacion-make](../../../img/instalacion-make.png)
+- [make](https://www.gnu.org/software/make/): 0,391 s ± 0,068 s de instalación. [instalacion-make](../../../img/instalacion-make.png)
 
 - [hatch](https://hatch.pypa.io/latest/): 2,088 s ± 0,169 s de instalación con uv, más 1,108 s de instalar uv, 3,196 s en total. [instalacion-hatch](../../../img/instalacion-hatch.png)
 
