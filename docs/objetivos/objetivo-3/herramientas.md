@@ -23,7 +23,7 @@ Tomo como tiempo de instalación lo que tarda en instalarse desde cero, por eso 
 
 - [uv](https://docs.astral.sh/uv/): 1,108 s ± 0,168 s de instalación. [instalacion-uv](../../../img/instalacion-uv.png)
 
-- [pixi](https://pixi.prefix.dev/latest/): 7,777 s ± 4,074 s de instalación. [instalacion-pixi](../../../img/instalacion-pixi.png)
+- [pixi](https://pixi.prefix.dev/latest/): 1,718 s ± 0,096 s de instalación. [instalacion-pixi](../../../img/instalacion-pixi.png)
 
 ### Elección
 
