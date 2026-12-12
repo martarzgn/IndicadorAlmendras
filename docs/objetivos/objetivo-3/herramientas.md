@@ -15,8 +15,6 @@ Cada medida se hace con hyperfine, repitiendo 10 veces. Todo se mide en mi orden
 
 Tomo como tiempo de instalación lo que tarda en instalarse desde cero, por eso mido sin caché. Es importante elegir bien porque se va a instalar y probar muchas veces y es decisivo que tarde poco.
 
-pipenv y conda no usan pyproject.toml, el fichero estándar de Python, sino su propio formato, así que no las mido.
-
 - poetry: 19,891 s ± 4,405 s de instalación. [instalacion-poetry](../../../img/instalacion-poetry.png)
 
 - pdm: 12,055 s ± 0,459 s de instalación. [instalacion-pdm](../../../img/instalacion-pdm.png)
