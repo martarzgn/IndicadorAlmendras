@@ -21,7 +21,7 @@ Tomo como tiempo de instalación lo que tarda en instalarse desde cero, por eso 
 
 - [hatch](https://hatch.pypa.io/latest/): 6,608 s ± 1,540 s de instalación. [instalacion-hatch](../../../img/instalacion-hatch.png)
 
-- [uv](https://docs.astral.sh/uv/): 8,730 s ± 1,475 s de instalación. [instalacion-uv](../../../img/instalacion-uv.png)
+- [uv](https://docs.astral.sh/uv/): 1,108 s ± 0,168 s de instalación. [instalacion-uv](../../../img/instalacion-uv.png)
 
 - [pixi](https://pixi.prefix.dev/latest/): 7,777 s ± 4,074 s de instalación. [instalacion-pixi](../../../img/instalacion-pixi.png)
 
