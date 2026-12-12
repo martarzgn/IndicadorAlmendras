@@ -13,7 +13,7 @@ Cada medida se hace con hyperfine, repitiendo porque el tiempo cambia de una vez
 
 ### Tiempo de instalación
 
-Tomo como tiempo de instalación lo que tarda en instalarse desde cero, por eso mido sin caché. Es importante elegir bien porque se va a instalar y probar muchas veces y es decisivo que tarde poco.
+Tomo como tiempo de instalación lo que tarda en instalarse desde cero, por eso mido sin caché. Si una herramienta se instala con uv, le sumo lo que tarda en instalarse uv, porque para usarlo también hay que instalarlo. Es importante elegir bien porque se va a instalar y probar muchas veces y es decisivo que tarde poco.
 
 - [poetry](https://python-poetry.org/): 19,891 s ± 4,405 s de instalación. [instalacion-poetry](../../../img/instalacion-poetry.png)
 
