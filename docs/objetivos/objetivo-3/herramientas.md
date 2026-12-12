@@ -1,7 +1,7 @@
 # Elección del gestor de dependencias y de tareas
 
 Los criterios están en el issue 
-[#14](https://github.com/martarzgn/IndicadorAlmendras/issues/14). Cada medida se hace con hyperfine, repitiendo 10 veces. Todo se mide en mi ordenador con Ubuntu 24.04.4 LTS.
+[#14](https://github.com/martarzgn/IndicadorAlmendras/issues/14): tiempo de instalación, tiempo de ejecución de check en el gestor de tareas y que use pyproject.toml en el gestor de dependencias. Cada medida se hace con hyperfine, repitiendo 10 veces. Todo se mide en mi ordenador con Ubuntu 24.04.4 LTS.
 
 
 ## Elección del gestor de dependencias
