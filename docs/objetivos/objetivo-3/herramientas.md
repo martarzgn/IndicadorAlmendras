@@ -43,6 +43,8 @@ Las cinco usan pyproject.toml, así que decide el tiempo de instalación. Elijo 
 
 - [hatch](https://hatch.pypa.io/latest/): 2,088 s ± 0,169 s de instalación con uv, más 1,108 s de instalar uv, 3,196 s en total. [instalacion-hatch](../../../img/instalacion-hatch.png)
 
+- [taskipy](https://github.com/taskipy/taskipy): 0,668 s ± 0,055 s de instalación con uv. [instalacion-taskipy](../../../img/instalacion-taskipy.png)
+
 ### Tiempo de ejecución de check
 
 - poethepoet: 0,177 s ± 0,025 s de ejecución. [ejecucion-check-poethepoet](../../../img/ejecucion-check-poethepoet.png)
