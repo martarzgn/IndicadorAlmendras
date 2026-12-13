@@ -33,6 +33,7 @@ Las cinco usan pyproject.toml, así que decide el tiempo de instalación. Elijo 
 
 ### Criterios
 
+- Que las tareas se definan en pyproject.toml: para que la configuración esté en el mismo fichero que el proyecto y sus dependencias, para centralizar el entorno y que tenga más coherencia en el proyecto.
 - Tiempo de instalación: Lo que tarda en instalarse la herramienta.
 - Tiempo de ejecución de check: lo que tarda en ejecutar la tarea check. Es importante porque se lanza muchas más veces de las que se instala la herramienta.
 
