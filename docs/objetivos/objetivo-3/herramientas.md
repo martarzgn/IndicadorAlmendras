@@ -55,6 +55,8 @@ Las cinco usan pyproject.toml, así que decide el tiempo de instalación. Elijo 
 
 - taskipy: 0,157 s ± 0,031 s de ejecución. [ejecucion-check-taskipy](../../../img/ejecucion-check-taskipy.png)
 
+- tox: 0,393 s ± 0,033 s de ejecución. [ejecucion-check-tox](../../../img/ejecucion-check-tox.png)
+
 ### Elección
 
 Elijo make porque es la que menos tarda en instalarse, 0,391 s, frente a 1,551 s de doit, 1,634 s de poethepoet, 1,915 s de nox y 3,196 s de hatch. También es la que menos tarda en ejecutar check, 0,097 s, frente a 0,155 s de hatch, 0,177 s de poethepoet, 0,191 s de nox y 0,203 s de doit.
