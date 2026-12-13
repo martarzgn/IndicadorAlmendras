@@ -59,4 +59,7 @@ Las cinco usan pyproject.toml, así que decide el tiempo de instalación. Elijo 
 
 ### Elección
 
-Elijo make porque es la que menos tarda en instalarse, 0,391 s, frente a 1,551 s de doit, 1,634 s de poethepoet, 1,915 s de nox y 3,196 s de hatch. También es la que menos tarda en ejecutar check, 0,097 s, frente a 0,155 s de hatch, 0,177 s de poethepoet, 0,191 s de nox y 0,203 s de doit.
+Las cuatro herramientas definen las tareas en pyproject.toml, así que deciden los tiempos de instalación y de ejecución de check.
+En los tiempos de instalación, la herramienta más rápida es taskipy con 0,668 s, seguida de poethepoet con 0,694 s, tox con 0,890 s y por último hatch con 2,429 s.
+En los tiempos de ejecución de check, la herramienta más rápida también es taskipy con 0,157 s, en segundo lugar poethepoet con 0,163 s, hatch con 0,207 s y, la última es tox con 0,393 s.
+Elijo taskipy ya que es la más rápida en ambos criterios de tiempo. Además cumple el primer criterio porque define las tareas en pyproject.toml.
