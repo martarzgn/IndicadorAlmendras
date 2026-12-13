@@ -53,6 +53,7 @@ Las cinco usan pyproject.toml, así que decide el tiempo de instalación. Elijo 
 
 - hatch: 0,207 s ± 0,022 s de ejecución. [ejecucion-check-hatch](../../../img/ejecucion-check-hatch.png)
 
+- taskipy: 0,157 s ± 0,031 s de ejecución. [ejecucion-check-taskipy](../../../img/ejecucion-check-taskipy.png)
 
 ### Elección
 
