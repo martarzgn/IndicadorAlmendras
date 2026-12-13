@@ -39,7 +39,7 @@ Las cinco usan pyproject.toml, así que decide el tiempo de instalación. Elijo 
 
 ### Tiempo de instalación
 
-- [poethepoet](https://poethepoet.natn.io/): 0,526 s ± 0,032 s de instalación con uv, más 1,108 s de instalar uv, 1,634 s en total.  [instalacion-poethepoet](../../../img/instalacion-poethepoet.png)
+- [poethepoet](https://poethepoet.natn.io/): 0,694 s ± 0,067 s de instalación con uv. [instalacion-poethepoet](../../../img/instalacion-poethepoet.png)
 
 - [hatch](https://hatch.pypa.io/latest/): 2,088 s ± 0,169 s de instalación con uv, más 1,108 s de instalar uv, 3,196 s en total. [instalacion-hatch](../../../img/instalacion-hatch.png)
 
