@@ -51,7 +51,7 @@ Las cinco usan pyproject.toml, así que decide el tiempo de instalación. Elijo 
 
 - poethepoet: 0,163 s ± 0,031 s de ejecución. [ejecucion-check-poethepoet](../../../img/ejecucion-check-poethepoet.png)
 
-- hatch: 0,155 s ± 0,002 s de ejecución. [ejecucion-check-hatch](../../../img/ejecucion-check-hatch.png)
+- hatch: 0,207 s ± 0,022 s de ejecución. [ejecucion-check-hatch](../../../img/ejecucion-check-hatch.png)
 
 
 ### Elección
