@@ -104,11 +104,11 @@ con tu cosecha, que es lo que mis padres no tienen.
 - [Milestones](docs/objetivos/objetivo-1/milestones.md)
 
 ## Automatización (Objetivo 3)
-Para usar el proyecto hace falta tener instalados Python 3.12 o posterior, uv y make.
+Para usar el proyecto hace falta tener instalados Python 3.12 o posterior, uv y taskipy. Para instalar esta herramienta se utiliza el comando `uv tool install taskipy`
 
-Para instalar el proyecto y sus dependencias se usa `make install`.
+Para instalar el proyecto y sus dependencias se usa `task install`.
 
-Para comprobar que el código no tiene errores de sintaxis: `make check`.
+Para comprobar que el código no tiene errores de sintaxis: `task check`.
 
 [Enlace a la elección de las herramientas](docs/objetivos/objetivo-3/herramientas.md)
 
