@@ -41,23 +41,11 @@ Las cinco usan pyproject.toml, así que decide el tiempo de instalación. Elijo 
 
 - [poethepoet](https://poethepoet.natn.io/): 0,526 s ± 0,032 s de instalación con uv, más 1,108 s de instalar uv, 1,634 s en total.  [instalacion-poethepoet](../../../img/instalacion-poethepoet.png)
 
-- [doit](https://pydoit.org/): 0,443 s ± 0,059 s de instalación con uv, más 1,108 s de instalar uv, 1,551 s en total. [instalacion-doit](../../../img/instalacion-doit.png)
-
-- [nox](https://nox.thea.codes/en/stable/): 0,807 s ± 0,143 s de instalación con uv, más 1,108 s de instalar uv, 1,915 s en total. [instalacion-nox](../../../img/instalacion-nox.png)
-
-- [make](https://www.gnu.org/software/make/): 0,391 s ± 0,068 s de instalación. [instalacion-make](../../../img/instalacion-make.png)
-
 - [hatch](https://hatch.pypa.io/latest/): 2,088 s ± 0,169 s de instalación con uv, más 1,108 s de instalar uv, 3,196 s en total. [instalacion-hatch](../../../img/instalacion-hatch.png)
 
 ### Tiempo de ejecución de check
 
-- make: 0,097 s ± 0,027 s de ejecución. [ejecucion-check-make](../../../img/ejecucion-check-make.png)
-
 - poethepoet: 0,177 s ± 0,025 s de ejecución. [ejecucion-check-poethepoet](../../../img/ejecucion-check-poethepoet.png)
-
-- doit: 0,203 s ± 0,021 s de ejecución. [ejecucion-check-doit](../../../img/ejecucion-check-doit.png)
-
-- nox: 0,191 s ± 0,034 s de ejecución. [ejecucion-check-nox](../../../img/ejecucion-check-nox.png)
 
 - hatch: 0,155 s ± 0,002 s de ejecución. [ejecucion-check-hatch](../../../img/ejecucion-check-hatch.png)
 
