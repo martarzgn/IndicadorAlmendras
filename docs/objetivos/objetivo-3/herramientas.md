@@ -41,6 +41,8 @@ Las cinco usan pyproject.toml, así que decide el tiempo de instalación. Elijo 
 
 - [poethepoet](https://poethepoet.natn.io/): 16,043 s ± 12,774 s de instalación con pip. [instalacion-poethepoet-pip](../../../img/instalacion-poethepoet-pip.png)
 
+- [poethepoet](https://poethepoet.natn.io/): 4,953 s ± 2,381 s de instalación con uv tool install. [instalacion-poethepoet-uv-tool](../../../img/instalacion-poethepoet-uv-tool.png)
+
 - [taskipy](https://github.com/taskipy/taskipy): 11,856 s ± 5,721 s de instalación con pip. [instalacion-taskipy-pip](../../../img/instalacion-taskipy-pip.png)
 
 ### Tiempo de ejecución de check
