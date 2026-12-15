@@ -2,4 +2,4 @@ lenguaje: python
 entidad: indicador_almendras/cooperativa.py
 automatizar:
   fichero: pyproject.toml
-  orden: task
+  orden: uv run ztn run
