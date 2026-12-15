@@ -49,6 +49,8 @@ Las cinco usan pyproject.toml, así que decide el tiempo de instalación. Elijo 
 
 - [Zetten](https://docs.zetten.in): 8,621 s ± 3,175 s de instalación con pip. [instalacion-zetten-pip](../../../img/instalacion-zetten-pip.png)
 
+- [Zetten](https://docs.zetten.in): 7,158 s ± 2,911 s de instalación con uv add. [instalacion-zetten-uv-add](../../../img/instalacion-zetten-uv-add.png)
+
 ### Tiempo de ejecución de check
 
 - poethepoet: 0,163 s ± 0,031 s de ejecución. [ejecucion-check-poethepoet](../../../img/ejecucion-check-poethepoet.png)
