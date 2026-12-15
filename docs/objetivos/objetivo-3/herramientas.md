@@ -23,7 +23,7 @@ Tomo como tiempo de instalación lo que tarda en instalarse desde cero, por eso 
 
 - [pdm binario](https://pdm-project.org/en/latest/): 26,365 s ± 7,561 s de instalación con su binario de GitHub. [instalacion-pdm-binario](../../../img/instalacion-pdm-binario.png)
 
-- [hatch](https://hatch.pypa.io/latest/): 2,088 s ± 0,169 s de instalación con uv, más 1,108 s de instalar uv, 3,196 s en total. [instalacion-hatch](../../../img/instalacion-hatch.png)
+- [hatch binario](https://hatch.pypa.io/latest/): 11,321 s ± 1,472 s de instalación con su binario de GitHub. [instalacion-hatch](../../../img/instalacion-hatch.png)
 
 - [uv binario](https://docs.astral.sh/uv/): 5,277 s ± 2,140 s de instalación con su binario de GitHub. [instalacion-uv](../../../img/instalacion-uv.png)
 
