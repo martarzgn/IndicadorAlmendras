@@ -15,7 +15,7 @@ Cada medida se hace con hyperfine, repitiendo porque el tiempo cambia de una vez
 
 Tomo como tiempo de instalación lo que tarda en instalarse desde cero, por eso mido sin caché. Si una herramienta se instala con uv, le sumo lo que tarda en instalarse uv, porque para usarlo también hay que instalarlo. Es importante elegir bien porque se va a instalar y probar muchas veces y es decisivo que tarde poco.
 
-- [poetry](https://python-poetry.org/): 1,982 s ± 0,366 s de instalación con uv, más 1,108 s de instalar uv, 3,090 s en total. [instalacion-poetry](../../../img/instalacion-poetry.png)
+- [poetry](https://python-poetry.org/): 23,688 s ± 1,265 s de instalación con su instalador oficial. [instalacion-poetry](../../../img/instalacion-poetry.png)
 
 - [pdm uv](https://pdm-project.org/en/latest/): 3,394 s ± 0,945 s de instalación con uv tool install, más 5,277 s de instalar uv, 8,671 s en total. [instalacion-pdm](../../../img/instalacion-pdm.png)
 
