@@ -25,6 +25,8 @@ Tomo como tiempo de instalación lo que tarda en instalarse desde cero, por eso 
 
 - [hatch binario](https://hatch.pypa.io/latest/): 11,321 s ± 1,472 s de instalación con su binario de GitHub. [instalacion-hatch](../../../img/instalacion-hatch.png)
 
+- [hatch pip](https://hatch.pypa.io/latest/): 22,978 s ± 2,641 s de instalación con pip. [instalacion-hatch-pip](../../../img/instalacion-hatch-pip.png)
+
 - [uv binario](https://docs.astral.sh/uv/): 5,277 s ± 2,140 s de instalación con su binario de GitHub. [instalacion-uv](../../../img/instalacion-uv.png)
 
 - [uv sh](https://docs.astral.sh/uv/): 7,726 s ± 2,494 s de instalación con su instalador install.sh. [instalacion-uv-sh](../../../img/instalacion-uv-sh.png)
