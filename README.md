@@ -104,11 +104,11 @@ con tu cosecha, que es lo que mis padres no tienen.
 - [Milestones](docs/objetivos/objetivo-1/milestones.md)
 
 ## Automatización (Objetivo 3)
-Para usar el proyecto hace falta tener instalados Python 3.12 o posterior, uv y taskipy. Para instalar esta herramienta se utiliza el comando `uv tool install taskipy`
+Para usar el proyecto hace falta tener instalados Python 3.12 o posterior y uv. No hay que instalar un gestor de tareas aparte ya que Zetten es una dependencia del proyecto y lo instala uv.
 
-Para instalar el proyecto y sus dependencias se usa `task install`.
+Para instalar el proyecto y sus dependencias se usa `uv sync`.
 
-Para comprobar que el código no tiene errores de sintaxis: `task check`.
+Para comprobar que el código no tiene errores de sintaxis: `uv run ztn run check`.
 
 [Enlace a la elección de las herramientas](docs/objetivos/objetivo-3/herramientas.md)
 
