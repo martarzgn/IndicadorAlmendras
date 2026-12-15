@@ -53,7 +53,7 @@ Las cinco usan pyproject.toml, así que decide el tiempo de instalación. Elijo 
 
 ### Tiempo de ejecución de check
 
-- poethepoet: 0,163 s ± 0,031 s de ejecución. [ejecucion-check-poethepoet](../../../img/ejecucion-check-poethepoet.png)
+- poethepoet: 101,1 ms ± 1,8 ms de ejecución. [ejecucion-check-poethepoet](../../../img/ejecucion-check-poethepoet.png)
 
 - taskipy: 0,157 s ± 0,031 s de ejecución. [ejecucion-check-taskipy](../../../img/ejecucion-check-taskipy.png)
 
