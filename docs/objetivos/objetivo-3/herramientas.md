@@ -63,5 +63,5 @@ Busqué las herramientas en [Awesome Python](https://github.com/vinta/awesome-py
 
 ### Elección
 
-Las tres herramientas zumplen el primer criterio de definir las tareas en pyproject.toml. Entre poethepoet, Zetten y taskipy, la más rápida en instalarse es poethepoet (4,827 s) y la más rápida ejecutando check es Zetten (55,2 ms).
+Las tres herramientas cumplen el primer criterio de definir las tareas en pyproject.toml. Entre poethepoet, Zetten y taskipy, la más rápida en instalarse es poethepoet (4,827 s) y la más rápida ejecutando check es Zetten (55,2 ms).
 Como check se lanza muchas más veces de las que se instala la herramienta, elijo Zetten. Tarda 2,331 s más en instalarse que poethepoet, pero ahorra 45,9 ms por cada check y recupera esa diferencia en unas 51 ejecuciones.
