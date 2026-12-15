@@ -57,6 +57,8 @@ Las cinco usan pyproject.toml, así que decide el tiempo de instalación. Elijo 
 
 - taskipy: 73,3 ms ± 0,8 ms de ejecución. [ejecucion-check-taskipy](../../../img/ejecucion-check-taskipy.png)
 
+- Zetten: 55,2 ms ± 0,3 ms de ejecución. [ejecucion-check-zetten](../../../img/ejecucion-check-zetten.png)
+
 ### Elección
 
 Las cuatro herramientas definen las tareas en pyproject.toml, así que deciden los tiempos de instalación y de ejecución de check.
