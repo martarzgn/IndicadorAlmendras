@@ -27,7 +27,7 @@ Tomo como tiempo de instalación lo que tarda en instalarse desde cero, por eso 
 
 - [uv pip](https://docs.astral.sh/uv/): 8,757 s ± 1,800 s de instalación con pip. [instalacion-uv-pip](../../../img/instalacion-uv-pip.png)
 
-- [pixi](https://pixi.prefix.dev/latest/): 1,718 s ± 0,096 s de instalación. [instalacion-pixi](../../../img/instalacion-pixi.png)
+- [pixi binario](https://pixi.prefix.dev/latest/): 15,176 s ± 6,400 s de instalación con su binario de GitHub. [instalacion-pixi](../../../img/instalacion-pixi.png)
 
 ### Elección
 
