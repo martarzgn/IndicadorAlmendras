@@ -41,21 +41,13 @@ Las cinco usan pyproject.toml, así que decide el tiempo de instalación. Elijo 
 
 - [poethepoet](https://poethepoet.natn.io/): 0,694 s ± 0,067 s de instalación con uv. [instalacion-poethepoet](../../../img/instalacion-poethepoet.png)
 
-- [hatch](https://hatch.pypa.io/latest/): 2,429 s ± 1,368 s de instalación con uv. [instalacion-hatch](../../../img/instalacion-hatch.png)
-
 - [taskipy](https://github.com/taskipy/taskipy): 0,668 s ± 0,055 s de instalación con uv. [instalacion-taskipy](../../../img/instalacion-taskipy.png)
-
-- [tox](https://tox.wiki/): 0,890 s ± 0,053 s de instalacion con uv. [instalacion-tox](../../../img/instalacion-tox.png)
 
 ### Tiempo de ejecución de check
 
 - poethepoet: 0,163 s ± 0,031 s de ejecución. [ejecucion-check-poethepoet](../../../img/ejecucion-check-poethepoet.png)
 
-- hatch: 0,207 s ± 0,022 s de ejecución. [ejecucion-check-hatch](../../../img/ejecucion-check-hatch.png)
-
 - taskipy: 0,157 s ± 0,031 s de ejecución. [ejecucion-check-taskipy](../../../img/ejecucion-check-taskipy.png)
-
-- tox: 0,393 s ± 0,033 s de ejecución. [ejecucion-check-tox](../../../img/ejecucion-check-tox.png)
 
 ### Elección
 
