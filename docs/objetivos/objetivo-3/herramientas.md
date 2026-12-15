@@ -55,7 +55,7 @@ Las cinco usan pyproject.toml, así que decide el tiempo de instalación. Elijo 
 
 - poethepoet: 101,1 ms ± 1,8 ms de ejecución. [ejecucion-check-poethepoet](../../../img/ejecucion-check-poethepoet.png)
 
-- taskipy: 0,157 s ± 0,031 s de ejecución. [ejecucion-check-taskipy](../../../img/ejecucion-check-taskipy.png)
+- taskipy: 73,3 ms ± 0,8 ms de ejecución. [ejecucion-check-taskipy](../../../img/ejecucion-check-taskipy.png)
 
 ### Elección
 
