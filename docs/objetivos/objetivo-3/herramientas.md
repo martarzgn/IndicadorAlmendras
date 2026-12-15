@@ -47,6 +47,8 @@ Las cinco usan pyproject.toml, así que decide el tiempo de instalación. Elijo 
 
 - [taskipy](https://github.com/taskipy/taskipy): 11,856 s ± 5,721 s de instalación con pip. [instalacion-taskipy-pip](../../../img/instalacion-taskipy-pip.png)
 
+- [Zetten](https://docs.zetten.in): 8,621 s ± 3,175 s de instalación con pip. [instalacion-zetten-pip](../../../img/instalacion-zetten-pip.png)
+
 ### Tiempo de ejecución de check
 
 - poethepoet: 0,163 s ± 0,031 s de ejecución. [ejecucion-check-poethepoet](../../../img/ejecucion-check-poethepoet.png)
