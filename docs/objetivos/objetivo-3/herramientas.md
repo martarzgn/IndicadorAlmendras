@@ -31,6 +31,8 @@ Las cinco usan pyproject.toml, así que decide el tiempo de instalación. Elijo 
 
 ## Elección del gestor de tareas
 
+Busqué las herramientas en [Awesome Python](https://github.com/vinta/awesome-python#build-tools), en el [tema task-runner de GitHub](https://github.com/topics/task-runner?l=python&o=desc&s=stars) y directamente en [PyPI](https://pypi.org/). 
+
 ### Criterios
 
 - Que las tareas se definan en pyproject.toml: para que la configuración esté en el mismo fichero que el proyecto y sus dependencias, para centralizar el entorno y que tenga más coherencia en el proyecto.
