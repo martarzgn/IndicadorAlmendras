@@ -3,3 +3,4 @@ entidad: indicador_almendras/cooperativa.py
 automatizar:
   fichero: pyproject.toml
   orden: uv run ztn run
+test: tests/test_cooperativa.py
