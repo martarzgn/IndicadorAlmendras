@@ -17,8 +17,6 @@ Tomo como tiempo de instalación lo que tarda en instalarse desde cero, por eso 
 
 - [poetry](https://python-poetry.org/): 23,688 s ± 1,265 s de instalación con su instalador oficial. [instalacion-poetry](../../../img/instalacion-poetry.png)
 
-- [poetry con venv y pip](https://python-poetry.org/): 25,599 s ± 5,499 s de instalación a mano con venv y pip. [instalacion-poetry-pip](../../../img/instalacion-poetry-pip.png)
-
 - [pdm uv](https://pdm-project.org/en/latest/): 3,394 s ± 0,945 s de instalación con uv tool install, más 5,277 s de instalar uv, 8,671 s en total. [instalacion-pdm](../../../img/instalacion-pdm.png)
 
 - [pdm binario](https://pdm-project.org/en/latest/): 26,365 s ± 7,561 s de instalación con su binario de GitHub. [instalacion-pdm-binario](../../../img/instalacion-pdm-binario.png)
