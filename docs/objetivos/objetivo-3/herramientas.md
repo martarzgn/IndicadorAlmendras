@@ -17,21 +17,13 @@ Tomo como tiempo de instalación lo que tarda en instalarse desde cero, por eso 
 
 - [poetry](https://python-poetry.org/): 23,688 s ± 1,265 s de instalación con su instalador oficial. [instalacion-poetry](../../../img/instalacion-poetry.png)
 
-- [pdm uv](https://pdm-project.org/en/latest/): 3,394 s ± 0,945 s de instalación con uv tool install, más 5,277 s de instalar uv, 8,671 s en total. [instalacion-pdm](../../../img/instalacion-pdm.png)
+- [pdm](https://pdm-project.org/en/latest/): 3,394 s ± 0,945 s de instalación con uv tool install, más 5,277 s de instalar uv, 8,671 s en total. [instalacion-pdm](../../../img/instalacion-pdm.png)
 
-- [pdm binario](https://pdm-project.org/en/latest/): 26,365 s ± 7,561 s de instalación con su binario de GitHub. [instalacion-pdm-binario](../../../img/instalacion-pdm-binario.png)
+- [hatch](https://hatch.pypa.io/latest/): 11,321 s ± 1,472 s de instalación con su binario de GitHub. [instalacion-hatch](../../../img/instalacion-hatch.png)
 
-- [hatch binario](https://hatch.pypa.io/latest/): 11,321 s ± 1,472 s de instalación con su binario de GitHub. [instalacion-hatch](../../../img/instalacion-hatch.png)
+- [uv](https://docs.astral.sh/uv/): 5,277 s ± 2,140 s de instalación con su binario de GitHub. [instalacion-uv](../../../img/instalacion-uv.png)
 
-- [hatch pip](https://hatch.pypa.io/latest/): 22,978 s ± 2,641 s de instalación con pip. [instalacion-hatch-pip](../../../img/instalacion-hatch-pip.png)
-
-- [uv binario](https://docs.astral.sh/uv/): 5,277 s ± 2,140 s de instalación con su binario de GitHub. [instalacion-uv](../../../img/instalacion-uv.png)
-
-- [uv sh](https://docs.astral.sh/uv/): 7,726 s ± 2,494 s de instalación con su instalador install.sh. [instalacion-uv-sh](../../../img/instalacion-uv-sh.png)
-
-- [uv pip](https://docs.astral.sh/uv/): 8,757 s ± 1,800 s de instalación con pip. [instalacion-uv-pip](../../../img/instalacion-uv-pip.png)
-
-- [pixi binario](https://pixi.prefix.dev/latest/): 15,176 s ± 6,400 s de instalación con su binario de GitHub. [instalacion-pixi](../../../img/instalacion-pixi.png)
+- [pixi](https://pixi.prefix.dev/latest/): 15,176 s ± 6,400 s de instalación con su binario de GitHub. [instalacion-pixi](../../../img/instalacion-pixi.png)
 
 ### Elección
 
@@ -49,15 +41,9 @@ Busqué las herramientas en [Awesome Python](https://github.com/vinta/awesome-py
 
 ### Tiempo de instalación
 
-- [poethepoet](https://poethepoet.natn.io/): 16,043 s ± 12,774 s de instalación con pip. [instalacion-poethepoet-pip](../../../img/instalacion-poethepoet-pip.png)
-
-- [poethepoet](https://poethepoet.natn.io/): 4,953 s ± 2,381 s de instalación con uv tool install. [instalacion-poethepoet-uv-tool](../../../img/instalacion-poethepoet-uv-tool.png)
-
 - [poethepoet](https://poethepoet.natn.io/): 4,827 s ± 1,790 s de instalación con uv add --dev. [instalacion-poethepoet-uv-add](../../../img/instalacion-poethepoet-uv-add.png)
 
 - [taskipy](https://github.com/taskipy/taskipy): 11,856 s ± 5,721 s de instalación con pip. [instalacion-taskipy-pip](../../../img/instalacion-taskipy-pip.png)
-
-- [Zetten](https://docs.zetten.in): 8,621 s ± 3,175 s de instalación con pip. [instalacion-zetten-pip](../../../img/instalacion-zetten-pip.png)
 
 - [Zetten](https://docs.zetten.in): 7,158 s ± 2,911 s de instalación con uv add. [instalacion-zetten-uv-add](../../../img/instalacion-zetten-uv-add.png)
 
