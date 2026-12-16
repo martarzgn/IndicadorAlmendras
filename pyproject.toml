@@ -1,0 +1,17 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "indicador-almendras"
+version = "0.3.0"
+requires-python = ">=3.12"
+dependencies = [
+    "zetten>=1.3.4",
+]
+
+[tool.zetten.tasks.install]
+cmd = "uv sync"
+
+[tool.zetten.tasks.check]
+cmd = 'python3 -c "import ast,sys; [ast.parse(open(f).read(), f) for f in sys.argv[1:]]" indicador_almendras/*.py'
