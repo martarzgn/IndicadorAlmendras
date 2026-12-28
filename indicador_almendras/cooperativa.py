@@ -6,7 +6,7 @@ from indicador_almendras.campania import Campania
 from indicador_almendras.decision import Decision
 from indicador_almendras.variedad import Variedad
 
-UMBRAL_VENTA = Decimal("0.95")
+UMBRAL_VENTA = Decimal("0.93")
 
 
 class SinPreciosAnterioresError(Exception):
