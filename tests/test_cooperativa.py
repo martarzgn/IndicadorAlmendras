@@ -41,3 +41,8 @@ class TestDecidir(unittest.TestCase):
     def test_falla_si_ninguna_campania_anterior_tiene_precio(self):
         with self.assertRaises(SinPreciosAnterioresError):
             self.cooperativa.decidir(CAMPANIA_2026, date(2026, 9, 1))
+
+    def test_espera_si_el_precio_de_este_anio_sigue_subiendo(self):
+        campania_2023 = Campania(Variedad.COMUNA, date(2023, 9, 1), date(2023, 11, 30))
+        decision = self.cooperativa.decidir(campania_2023, date(2023, 9, 21))
+        self.assertEqual(decision, Decision.ESPERAR)
