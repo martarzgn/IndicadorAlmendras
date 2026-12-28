@@ -30,17 +30,30 @@ class Cooperativa:
         if not notas:
             raise SinPreciosAnterioresError(dia)
         media = sum(notas) / len(notas)
-        return Decision.VENDER if media >= UMBRAL_VENTA else Decision.ESPERAR
+        if media >= UMBRAL_VENTA and self._ha_dejado_de_subir(campania, dia):
+            return Decision.VENDER
+        return Decision.ESPERAR
+
+    def _ha_dejado_de_subir(self, campania: Campania, dia: date) -> bool:
+        publicados = self._publicados(campania)
+        ultimas = sorted(fecha for fecha in publicados if fecha <= dia)[-2:]
+        if len(ultimas) < 2:
+            return False
+        anterior, ultima = ultimas
+        return publicados[ultima] <= publicados[anterior]
 
     def _nota(self, campania: Campania, dia: date) -> Decimal | None:
-        publicados = {
-            fecha: precio
-            for fecha, precio in self.precios.get(campania.variedad, {}).items()
-            if precio is not None and campania.inicio <= fecha <= campania.plazo
-        }
+        publicados = self._publicados(campania)
         hasta_el_dia = [fecha for fecha in publicados if fecha <= dia]
         if not hasta_el_dia:
             return None
         ultima = max(hasta_el_dia)
         mas_alto = max(precio for fecha, precio in publicados.items() if fecha >= ultima)
         return publicados[ultima] / mas_alto
+
+    def _publicados(self, campania: Campania) -> dict[date, Decimal]:
+        return {
+            fecha: precio
+            for fecha, precio in self.precios.get(campania.variedad, {}).items()
+            if precio is not None and campania.inicio <= fecha <= campania.plazo
+        }
