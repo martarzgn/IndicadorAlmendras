@@ -30,9 +30,16 @@ class Cooperativa:
         if not notas:
             raise SinPreciosAnterioresError(dia)
         media = sum(notas) / len(notas)
+        if not self._hay_precio(campania.variedad, dia):
+            return Decision.ESPERAR
         if media >= UMBRAL_VENTA and self._ha_dejado_de_subir(campania, dia):
             return Decision.VENDER
         return Decision.ESPERAR
+
+    def _hay_precio(self, variedad: Variedad, dia: date) -> bool:
+        publicados = self.precios.get(variedad, {})
+        hasta_el_dia = [fecha for fecha in publicados if fecha <= dia]
+        return bool(hasta_el_dia) and publicados[max(hasta_el_dia)] is not None
 
     def _ha_dejado_de_subir(self, campania: Campania, dia: date) -> bool:
         publicados = self._publicados(campania)
