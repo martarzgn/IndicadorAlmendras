@@ -18,7 +18,7 @@ def campania_comuna(anio: int) -> Campania:
 def cooperativa_con_precios_de_la_lonja() -> Cooperativa:
     with PRECIOS_COMUNA.open() as fichero:
         precios = {
-            date.fromisoformat(fila["fecha"]): Decimal(fila["precio"])
+            date.fromisoformat(fila["fecha"]): Decimal(fila["precio"]) if fila["precio"] else None            
             for fila in csv.DictReader(fichero)
         }
     campanias = {campania_comuna(anio) for anio in range(2021, 2027)}
@@ -43,4 +43,8 @@ class TestDecidir(unittest.TestCase):
 
     def test_espera_si_el_precio_de_este_anio_sigue_subiendo(self):
         decision = self.cooperativa.decidir(campania_comuna(2023), date(2024, 2, 22))
+        self.assertEqual(decision, Decision.ESPERAR)
+
+    def test_espera_si_la_lonja_no_ha_dado_precio(self):
+        decision = self.cooperativa.decidir(campania_comuna(2023), date(2024, 8, 8))
         self.assertEqual(decision, Decision.ESPERAR)
