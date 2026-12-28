@@ -10,7 +10,9 @@ from indicador_almendras.decision import Decision
 from indicador_almendras.variedad import Variedad
 
 PRECIOS_COMUNA = Path(__file__).parent / "datos" / "precios_comuna.csv"
-CAMPANIA_2026 = Campania(Variedad.COMUNA, date(2026, 9, 1), date(2026, 11, 30))
+
+def campania_comuna(anio: int) -> Campania:
+    return Campania(Variedad.COMUNA, date(anio, 9, 1), date(anio + 1, 8, 31))
 
 
 def cooperativa_con_precios_de_la_lonja() -> Cooperativa:
@@ -19,10 +21,7 @@ def cooperativa_con_precios_de_la_lonja() -> Cooperativa:
             date.fromisoformat(fila["fecha"]): Decimal(fila["precio"])
             for fila in csv.DictReader(fichero)
         }
-    campanias = {
-        Campania(Variedad.COMUNA, date(anio, 9, 1), date(anio, 11, 30))
-        for anio in range(2021, 2027)
-    }
+    campanias = {campania_comuna(anio) for anio in range(2021, 2027)}
     return Cooperativa(precios={Variedad.COMUNA: precios}, campanias=campanias)
 
 
@@ -31,18 +30,17 @@ class TestDecidir(unittest.TestCase):
         self.cooperativa = cooperativa_con_precios_de_la_lonja()
 
     def test_vende_si_otros_anios_estaba_cerca_del_mas_alto(self):
-        decision = self.cooperativa.decidir(CAMPANIA_2026, date(2026, 11, 5))
+        decision = self.cooperativa.decidir(campania_comuna(2023), date(2023, 11, 2))
         self.assertEqual(decision, Decision.VENDER)
 
     def test_espera_si_otros_anios_subio_despues(self):
-        decision = self.cooperativa.decidir(CAMPANIA_2026, date(2026, 9, 3))
+        decision = self.cooperativa.decidir(campania_comuna(2026), date(2026, 11, 5))
         self.assertEqual(decision, Decision.ESPERAR)
 
     def test_falla_si_ninguna_campania_anterior_tiene_precio(self):
         with self.assertRaises(SinPreciosAnterioresError):
-            self.cooperativa.decidir(CAMPANIA_2026, date(2026, 9, 1))
+            self.cooperativa.decidir(campania_comuna(2026), date(2026, 9, 1))
 
     def test_espera_si_el_precio_de_este_anio_sigue_subiendo(self):
-        campania_2023 = Campania(Variedad.COMUNA, date(2023, 9, 1), date(2023, 11, 30))
-        decision = self.cooperativa.decidir(campania_2023, date(2023, 9, 21))
+        decision = self.cooperativa.decidir(campania_comuna(2023), date(2024, 2, 22))
         self.assertEqual(decision, Decision.ESPERAR)
