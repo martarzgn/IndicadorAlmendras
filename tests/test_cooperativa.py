@@ -57,3 +57,7 @@ def test_mi_tio_vende_segun_los_precios_de_la_guara():
     campania_guara = Campania(Variedad.GUARA, date(2023, 9, 1), date(2024, 8, 31))
     decision = cooperativa_con_precios_de_la_lonja().decidir(campania_guara, date(2023, 9, 21))
     assert_that(decision).is_equal_to(Decision.VENDER)
+
+def test_espera_si_solo_hay_un_precio_de_este_anio():
+    decision = cooperativa_con_precios_de_la_lonja().decidir(campania_comuna(2023), date(2023, 9, 7))
+    assert_that(decision).is_equal_to(Decision.ESPERAR)
