@@ -110,6 +110,8 @@ Para instalar el proyecto y sus dependencias se usa `uv sync`.
 
 Para comprobar que el código no tiene errores de sintaxis: `uv run ztn run check`.
 
+Para ejecutar los tests: `uv run ztn run test`.
+
 [Enlace a la elección de las herramientas](docs/objetivos/objetivo-3/herramientas.md)
 
 ## Configuración del repositorio y juego de rol
