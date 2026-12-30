@@ -17,4 +17,10 @@ cmd = "uv sync"
 cmd = 'python3 -c "import ast,sys; [ast.parse(open(f).read(), f) for f in sys.argv[1:]]" indicador_almendras/*.py'
 
 [tool.zetten.tasks.test]
-cmd = "python3 -m unittest discover tests"
+cmd = "python3 -m pytest tests"
+
+[dependency-groups]
+dev = [
+    "pyassert>=0.4.2",
+    "pytest>=9.2.0",
+]
