@@ -17,8 +17,7 @@ def campania_comuna(anio: int) -> Campania:
 
 
 def cooperativa_con_precios_de_la_lonja() -> Cooperativa:
-    campanias = {campania_comuna(anio) for anio in range(2021, 2027)}
-    return Cooperativa(PAGINA_LONJA.read_text(encoding="utf-8"), campanias)
+    return Cooperativa(PAGINA_LONJA.read_text(encoding="utf-8"))
 
 
 @pytest.mark.parametrize("variedad, precio", [

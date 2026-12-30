@@ -14,18 +14,17 @@ class SinPreciosAnterioresError(Exception):
         super().__init__(f"Ninguna campaña anterior tiene precio publicado hasta el {dia:%d/%m}")
         self.dia = dia
 
+
 class Cooperativa:
-    def __init__(self, pagina_lonja: str, campanias: set[Campania]):
+    def __init__(self, pagina_lonja: str):
         self.precios = leer_precios(pagina_lonja)
-        self.campanias = campanias
 
     def decidir(self, campania: Campania, dia: date) -> Decision:
         notas = []
-        for anterior in self.campanias:
-            if anterior.es_anterior_a(campania):
-                nota = self._nota(anterior, anterior.dia_equivalente(dia, campania))
-                if nota is not None:
-                    notas.append(nota)
+        for anterior in self._campanias_anteriores(campania):
+            nota = self._nota(anterior, anterior.dia_equivalente(dia, campania))
+            if nota is not None:
+                notas.append(nota)
         if not notas:
             raise SinPreciosAnterioresError(dia)
         media = sum(notas) / len(notas)
@@ -34,6 +33,11 @@ class Cooperativa:
         if media >= UMBRAL_VENTA and self._ha_dejado_de_subir(campania, dia):
             return Decision.VENDER
         return Decision.ESPERAR
+
+    def _campanias_anteriores(self, campania: Campania) -> list[Campania]:
+        primer_precio = min(self.precios[campania.variedad])
+        anios_con_precios = campania.inicio.year - primer_precio.year
+        return [campania.hace(anios) for anios in range(1, anios_con_precios + 1)]
 
     def _hay_precio(self, variedad: Variedad, dia: date) -> bool:
         publicados = self.precios.get(variedad, {})

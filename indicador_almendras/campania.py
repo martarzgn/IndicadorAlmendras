@@ -10,8 +10,12 @@ class Campania:
     inicio: date
     plazo: date
 
-    def es_anterior_a(self, otra: "Campania") -> bool:
-        return self.variedad == otra.variedad and self.plazo < otra.inicio
+    def hace(self, anios: int) -> "Campania":
+        return Campania(
+            self.variedad,
+            self.inicio.replace(year=self.inicio.year - anios),
+            self.plazo.replace(year=self.plazo.year - anios),
+        )
 
     def dia_equivalente(self, dia: date, otra: "Campania") -> date:
         return self.inicio + (dia - otra.inicio)
