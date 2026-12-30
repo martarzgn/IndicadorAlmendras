@@ -1,4 +1,3 @@
-import csv
 from datetime import date
 from decimal import Decimal
 from pathlib import Path
@@ -11,20 +10,25 @@ from indicador_almendras.cooperativa import Cooperativa, SinPreciosAnterioresErr
 from indicador_almendras.decision import Decision
 from indicador_almendras.variedad import Variedad
 
-PRECIOS_COMUNA = Path(__file__).parent / "datos" / "precios_comuna.csv"
+PAGINA_LONJA = Path(__file__).parent / "datos" / "lonja_albacete.html"
 
 def campania_comuna(anio: int) -> Campania:
     return Campania(Variedad.COMUNA, date(anio, 9, 1), date(anio + 1, 8, 31))
 
 
 def cooperativa_con_precios_de_la_lonja() -> Cooperativa:
-    with PRECIOS_COMUNA.open() as fichero:
-        precios = {
-            date.fromisoformat(fila["fecha"]): Decimal(fila["precio"]) if fila["precio"] else None
-            for fila in csv.DictReader(fichero)
-        }
     campanias = {campania_comuna(anio) for anio in range(2021, 2027)}
-    return Cooperativa(precios={Variedad.COMUNA: precios}, campanias=campanias)
+    return Cooperativa(PAGINA_LONJA.read_text(encoding="utf-8"), campanias)
+
+
+@pytest.mark.parametrize("variedad, precio", [
+    (Variedad.COMUNA, Decimal("5.35")),
+    (Variedad.GUARA, Decimal("5.45")),
+])
+def test_cada_variedad_tiene_su_precio(variedad, precio):
+    precios = cooperativa_con_precios_de_la_lonja().precios[variedad]
+    assert_that(precios[date(2026, 11, 5)]).is_equal_to(precio)
+
 
 def test_vende_si_otros_anios_estaba_cerca_del_mas_alto():
     decision = cooperativa_con_precios_de_la_lonja().decidir(campania_comuna(2023), date(2023, 11, 2))

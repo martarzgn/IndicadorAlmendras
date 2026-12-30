@@ -1,9 +1,9 @@
-from dataclasses import dataclass, field
 from datetime import date
 from decimal import Decimal
 
 from indicador_almendras.campania import Campania
 from indicador_almendras.decision import Decision
+from indicador_almendras.lonja import leer_precios
 from indicador_almendras.variedad import Variedad
 
 UMBRAL_VENTA = Decimal("0.93")
@@ -14,11 +14,10 @@ class SinPreciosAnterioresError(Exception):
         super().__init__(f"Ninguna campaña anterior tiene precio publicado hasta el {dia:%d/%m}")
         self.dia = dia
 
-
-@dataclass(eq=False)
 class Cooperativa:
-    precios: dict[Variedad, dict[date, Decimal | None]] = field(default_factory=dict)
-    campanias: set[Campania] = field(default_factory=set)
+    def __init__(self, pagina_lonja: str, campanias: set[Campania]):
+        self.precios = leer_precios(pagina_lonja)
+        self.campanias = campanias
 
     def decidir(self, campania: Campania, dia: date) -> Decision:
         notas = []
